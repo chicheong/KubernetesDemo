@@ -1,0 +1,26 @@
+{
+  "generator-jhipster": {
+    "appsFolders": [
+      "GatewayDemo",
+      "MicroserviceDemo",
+      "MicroserviceDemo1",
+      "MicroserviceDemo2"
+    ],
+    "dbRandomPassword": "4444bf3ff87cb3598add5a3d25795e382fcb8fe7744c3b325c9bffccf358",
+    "deploymentApplicationType": "microservice",
+    "deploymentType": "kubernetes",
+    "directoryPath": "../",
+    "dockerPushCommand": "docker push",
+    "dockerRepositoryName": "cheong0427",
+    "ingressDomain": null,
+    "ingressType": null,
+    "istio": false,
+    "jwtSecretKey": "YjcxNTBmYTY4Zjk5Y2Y1NzVhNWFkZmNkZDA3Y2U5MDZmOWNlY2JjNDljZDNiZjJhYzgyOTI3NGYyYjEyNjhiYzMwOTM0YmQ4Y2Y4ZDM4ZjRlMjdhNjIwOTRjNGFiZTJhMzlmYg==",
+    "kubernetesNamespace": "default",
+    "kubernetesServiceType": "LoadBalancer",
+    "kubernetesStorageClassName": "",
+    "kubernetesUseDynamicStorage": true,
+    "monitoring": "no",
+    "serviceDiscoveryType": "consul"
+  }
+}

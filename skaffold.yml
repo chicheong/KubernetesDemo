@@ -1,0 +1,21 @@
+apiVersion: skaffold/v1
+kind: Config
+build:
+  artifacts:
+    - image: cheong0427/gatewaydemo
+      context: ../GatewayDemo
+      jib: {}
+    - image: cheong0427/microservicedemo
+      context: ../MicroserviceDemo
+      jib: {}
+    - image: cheong0427/microservicedemo1
+      context: ../MicroserviceDemo1
+      jib: {}
+    - image: cheong0427/microservicedemo2
+      context: ../MicroserviceDemo2
+      jib: {}
+  tagPolicy:
+    envTemplate:
+      template: "{{.IMAGE_NAME}}:latest"
+deploy:
+  kustomize: {}

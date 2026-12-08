@@ -1,0 +1,27 @@
+commonLabels:
+  app.kubernetes.io/genereted-by: JHipster
+
+resources:
+  # Individual apps
+  - gatewaydemo-k8s/gatewaydemo-deployment.yml
+  - gatewaydemo-k8s/gatewaydemo-service.yml
+  - gatewaydemo-k8s/gatewaydemo-mysql.yml
+  - gatewaydemo-k8s/gatewaydemo-elasticsearch.yml
+  - microservicedemo-k8s/microservicedemo-deployment.yml
+  - microservicedemo-k8s/microservicedemo-service.yml
+  - microservicedemo-k8s/microservicedemo-postgresql.yml
+  - microservicedemo-k8s/microservicedemo-elasticsearch.yml
+  - microservicedemo1-k8s/microservicedemo1-deployment.yml
+  - microservicedemo1-k8s/microservicedemo1-service.yml
+  - microservicedemo1-k8s/microservicedemo1-mysql.yml
+  - microservicedemo1-k8s/microservicedemo1-elasticsearch.yml
+  - microservicedemo2-k8s/microservicedemo2-deployment.yml
+  - microservicedemo2-k8s/microservicedemo2-service.yml
+  - microservicedemo2-k8s/microservicedemo2-mysql.yml
+  - microservicedemo2-k8s/microservicedemo2-elasticsearch.yml
+  # service discovery eureka/consul
+  - registry-k8s/consul.yml
+  - registry-k8s/consul-config-loader.yml
+  - registry-k8s/application-configmap.yml
+
+patchesJson6902:

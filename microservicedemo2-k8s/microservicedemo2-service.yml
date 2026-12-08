@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: microservicedemo2
+  namespace: default
+  labels:
+    app: microservicedemo2
+spec:
+  selector:
+    app: microservicedemo2
+  ports:
+    - name: http
+      port: 8082
